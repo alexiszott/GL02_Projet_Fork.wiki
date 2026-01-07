@@ -47,7 +47,7 @@ Setup (PowerShell):
         ⮡ example: <code>node caporalCli ical 2024-01-15 2024-06-30 SY02 MT09 -o mon_calendrier.ics</code>
     </ul>
     </li>
-    <li> maxcapacity : This command returns the maximum capacity for a given room (Spec F2)  
+    <li> maxcap : This command returns the maximum capacity for a given room (Spec F2)  
     <ul>
         <li>Parameter:
             <ul>
