@@ -10,6 +10,8 @@ Setup (PowerShell):
 2. Install dependencies:
    ```BASH
    npm install
+   npm install vega
+   npm install vega-lite
    ```
 
 3. Run the CLI test command:
