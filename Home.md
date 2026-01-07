@@ -65,17 +65,17 @@ Setup (PowerShell):
     </ul>
 </li>
 </br>
-<li> DisplayCaps : This command ... 
+<li> DisplayCaps : This command display the amounts of rooms per capacities
     <ul>
         <li>Parameter:
             <ul>
-                <li>day: </li>
-                ⮡ example: <code>node caporalCli.js DisplayCaps D102</code>
+                <li>day: The day identifier : L, MA, ME, J, V</li>
+                ⮡ example: <code>node caporalCli.js DisplayCaps L</code>
             </ul>
         </li>
         <li>Errors:
             <ul>
-                <li>Empty room identifier: <code>L’identifiant de la salle ne peut pas être vide.</code></li>
+                <li>Invalid day: <code>Invalid day. Format should be : 'L' or 'MA' or 'ME' or 'J' or 'V'</code></li>
                 <li>Non-existent room: <code>La salle n’existe pas.</code></li>
             </ul>
         </li>
