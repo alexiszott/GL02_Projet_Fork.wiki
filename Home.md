@@ -65,6 +65,49 @@ Setup (PowerShell):
     </ul>
 </li>
 
+<li> DisplayCaps : This command ... 
+    <ul>
+        <li>Parameter:
+            <ul>
+                <li>day: </li>
+                ⮡ example: <code>node caporalCli.js DisplayCaps D102</code>
+            </ul>
+        </li>
+        <li>Errors:
+            <ul>
+                <li>Empty room identifier: <code>L’identifiant de la salle ne peut pas être vide.</code></li>
+                <li>Non-existent room: <code>La salle n’existe pas.</code></li>
+            </ul>
+        </li>
+        <li>Returns: A list of free hours for each day (Monday–Friday) in 1-hour steps</li>
+    </ul>
+</li>
+
+<li> freeclasses : This command return the classes who are free with a start date and a end date
+    <ul>
+        <li>Parameter:
+            <ul>
+                <li>day: the starting day we want to search</li>
+            </ul>
+            <ul>
+                <li>start: the hours we want to search</li>
+            </ul>
+            <ul>
+                <li>end: the end date we want to search</li>
+            </ul>
+        </li>
+        <li>Errors:
+            <ul>
+                <li>Empty room identifier: <code>L’identifiant de la salle ne peut pas être vide.</code></li>
+                <li>Non-existent room: <code>La salle n’existe pas.</code></li>
+            </ul>
+        </li>
+        <li>Returns: A list of free hours for each day (Monday–Friday) in 1-hour steps</li>
+    </ul>
+</li>
+
+
+
 <li> freeroom : This command lists free time slots for a given room (Spec F3)  
     <ul>
         <li>Parameter:
