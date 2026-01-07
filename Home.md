@@ -82,28 +82,28 @@ Setup (PowerShell):
         <li>Returns: A list of capacity/li>
     </ul>
 </li>
-</br>
-
-<li> freeclasses : This command return the classes who are free with a start date and a end date
+<li> freeclasses : This command return the list of available classrooms
     <ul>
         <li>Parameter:
             <ul>
-                <li>day: the starting day we want to search</li>
+                <li>day: The day identifier, e.g., L, MA, ME, J, V</li>
             </ul>
             <ul>
-                <li>start: the hours we want to search</li>
+                <li>start: The Start time in format HH:MM</li>
             </ul>
             <ul>
-                <li>end: the end date we want to search</li>
+                <li>end: The end time in format HH:MM</li>
             </ul>
         </li>
         <li>Errors:
             <ul>
-                <li>Empty room identifier: <code>L’identifiant de la salle ne peut pas être vide.</code></li>
-                <li>Non-existent room: <code>La salle n’existe pas.</code></li>
+                <li>Invalid start time: <code>Format should be : HH:MM</code></li>
+                <li>Invalid end time: <code>Format should be : HH:MM</code></li>
+                <li>Invalid day: <code>Format should be : 'L' or 'MA' or 'ME' or 'J' or 'V'</code></li>
+                <li>Invalid time range: <code>Le end time est avant le start time ou alors les horraires sont en dehors des heures de cous</code></li>
             </ul>
         </li>
-        <li>Returns: A list of free hours for each day (Monday–Friday) in 1-hour steps</li>
+        <li>Returns: A list of free classes for a specific day and time range</li>
     </ul>
 </li>
 </br>
