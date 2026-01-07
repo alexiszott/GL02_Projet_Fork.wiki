@@ -1,5 +1,7 @@
 Guide utilisateur
 
+Lien du plan de test : https://docs.google.com/document/d/1EOdunaiqJb_HYCtpGGZsSL4ZyWrS-NBBoopmRVQ-eJY/edit?usp=sharing
+
 Setup (PowerShell):
 
 1. Open PowerShell and go to the project folder:
