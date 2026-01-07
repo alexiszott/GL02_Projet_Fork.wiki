@@ -79,7 +79,7 @@ Setup (PowerShell):
                 <li>Non-existent room: <code>La salle n’existe pas.</code></li>
             </ul>
         </li>
-        <li>Returns: A list of free hours for each day (Monday–Friday) in 1-hour steps</li>
+        <li>Returns: A list of capacity/li>
     </ul>
 </li>
 </br>
