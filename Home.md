@@ -64,7 +64,6 @@ Setup (PowerShell):
         <li>Returns: The largest capacity among all courses scheduled in the room</li>
     </ul>
 </li>
-</br>
 <li> DisplayCaps : This command display the amounts of rooms per capacities
     <ul>
         <li>Parameter:
@@ -106,8 +105,6 @@ Setup (PowerShell):
         <li>Returns: A list of free classes for a specific day and time range</li>
     </ul>
 </li>
-</br>
-
 <li> freeroom : This command lists free time slots for a given room (Spec F3)  
     <ul>
         <li>Parameter:
@@ -125,8 +122,6 @@ Setup (PowerShell):
         <li>Returns: A list of free hours for each day (Monday–Friday) in 1-hour steps</li>
     </ul>
 </li>
-</br>
-
 <li> checkconflicts : This command checks for scheduling conflicts in all CRU files by detecting overlapping time slots in the same room on the same day and week.
     <ul>
         <li>no option given : displays basic conflict report with course names, room, day and time</li>
@@ -156,8 +151,6 @@ Setup (PowerShell):
         </li>
     </ul>
     </li>
-</br>
-
     <li> tauxSalles : This command gives back a graph of occupation rates by classroom to the user in .svg and can export related data to a .csv file.
     </li>
     <ul>
@@ -188,8 +181,6 @@ Setup (PowerShell):
         </li>
     </ul>
 </ul>
-</br>
-
 #### Unit tests
 <li>  Max Capacity   
     <ul>
